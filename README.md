@@ -62,3 +62,13 @@ Each class has its own size multiplier. The log prints every gun's class and the
 | Compatibility | FixMissingRecoilProfile | on | Gives guns with no recoil profile (the Meat Fortress ones) a zero-recoil one, which stops crashes in the game's two-handed firing code and in Aiyke's code mod |
 | Debug | LogClassification | on | One line per gun type with its class, the reason and its multiplier, plus the Rotwiener weapon list. Turn off once you're set up |
 | Debug | LogMeasurements | off | Detailed diagnostics: sizes, grab points, firing setup, holder info, recoil-profile fixes |
+
+## AI SLOP DISCLOSURE!!!
+
+That's right, you heard me... There is no Santa Claus, there is no Easter Bunny, and there is NO PERFECT, FLAWLESS, UN-AI CREATED, Hotdogs Horseshoes and Handgrenades mod that lets you scale sosigguns... ALL HAIL Claude by Anthropic® (Opus 5.5 model™)!
+
+But in all seriousness, this mod was programmed by AI, with me taking the role of 'tester'. The pinnacle of my programming ability outside of visual scripting was making pong in C# for a highschool project. Then the pandemic hit, and I've failed to recreate that euphoric high ever since. I believe modern AI tools are great for people like me to turn 'game design thoughts' into actually tangible things you can play, but you have to careful not to get lazy, and let standards of quality or committment fall apart.
+
+Which is to say, while I'm pretty sure I've done a thorough enough job ironing out the bugs and making sure all the sosigguns work properly, there could still be unforeseen issues!
+
+*Please use the issues tab to let me know if you encounter any unintended bugs, issues, or incompatibilities, and make sure to include your BepInEx log, your mod list, and what happened before things went wrong!*
