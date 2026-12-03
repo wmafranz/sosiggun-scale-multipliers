@@ -1,0 +1,7 @@
+{
+  "name": "Sosiggun Scale Multipliers",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/wmafranz/sosiggun-scale-multipliers",
+  "description": "Allows you to change the size of sosigguns to your liking, with categorization for more granular tuning",
+  "dependencies": ["BepInEx-BepInExPack_H3VR-5.4.1700"]
+}
